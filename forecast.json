@@ -1,104 +1,104 @@
 {
-  "gerado_em": "2026-12-18T15:40:41.078373+00:00",
+  "gerado_em": "2026-12-19T14:50:48.801591+00:00",
   "lat": -22.1167,
   "lon": -45.05,
   "dias": [
     {
-      "data": "2026-12-18",
-      "tmax": 27.2,
-      "tmin": 19.2,
-      "prob_chuva": 42,
-      "condicao": "trovoadas"
-    },
-    {
       "data": "2026-12-19",
-      "tmax": 29.2,
-      "tmin": 18.7,
-      "prob_chuva": 35,
+      "tmax": 28.4,
+      "tmin": 19.1,
+      "prob_chuva": 43,
       "condicao": "trovoadas"
     },
     {
       "data": "2026-12-20",
-      "tmax": 29.1,
-      "tmin": 19.2,
-      "prob_chuva": 30,
+      "tmax": 29.4,
+      "tmin": 18.5,
+      "prob_chuva": 28,
       "condicao": "trovoadas"
     },
     {
       "data": "2026-12-21",
-      "tmax": 30.9,
-      "tmin": 18.4,
-      "prob_chuva": 22,
-      "condicao": "trovoadas"
+      "tmax": 30.2,
+      "tmin": 18.2,
+      "prob_chuva": 23,
+      "condicao": "garoa fraca"
     },
     {
       "data": "2026-12-22",
-      "tmax": 30.2,
-      "tmin": 18.7,
-      "prob_chuva": 12,
+      "tmax": 30.0,
+      "tmin": 18.6,
+      "prob_chuva": 9,
       "condicao": "garoa fraca"
     },
     {
       "data": "2026-12-23",
       "tmax": 31.0,
-      "tmin": 19.7,
-      "prob_chuva": 12,
-      "condicao": "trovoadas"
+      "tmin": 19.3,
+      "prob_chuva": 9,
+      "condicao": "garoa fraca"
     },
     {
       "data": "2026-12-24",
-      "tmax": 31.3,
-      "tmin": 19.2,
-      "prob_chuva": 17,
-      "condicao": "trovoadas"
+      "tmax": 31.8,
+      "tmin": 19.5,
+      "prob_chuva": 12,
+      "condicao": "garoa"
     },
     {
       "data": "2026-12-25",
-      "tmax": 31.4,
-      "tmin": 18.6,
-      "prob_chuva": 10,
-      "condicao": "garoa fraca"
+      "tmax": 31.7,
+      "tmin": 19.3,
+      "prob_chuva": 6,
+      "condicao": "nublado"
     },
     {
       "data": "2026-12-26",
       "tmax": 32.2,
-      "tmin": 19.6,
-      "prob_chuva": 11,
+      "tmin": 19.5,
+      "prob_chuva": 3,
       "condicao": "nublado"
     },
     {
       "data": "2026-12-27",
-      "tmax": 32.6,
-      "tmin": 19.8,
-      "prob_chuva": 9,
-      "condicao": "parcialmente nublado"
+      "tmax": 32.5,
+      "tmin": 19.7,
+      "prob_chuva": 1,
+      "condicao": "poucas nuvens"
     },
     {
       "data": "2026-12-28",
-      "tmax": 31.9,
-      "tmin": 19.0,
-      "prob_chuva": 7,
-      "condicao": "nublado"
+      "tmax": 32.5,
+      "tmin": 18.9,
+      "prob_chuva": 3,
+      "condicao": "poucas nuvens"
     },
     {
       "data": "2026-12-29",
-      "tmax": 31.2,
-      "tmin": 18.7,
-      "prob_chuva": 10,
-      "condicao": "nublado"
+      "tmax": 32.0,
+      "tmin": 19.0,
+      "prob_chuva": 3,
+      "condicao": "céu limpo"
     },
     {
       "data": "2026-12-30",
-      "tmax": 31.3,
-      "tmin": 19.3,
-      "prob_chuva": 7,
-      "condicao": "nublado"
+      "tmax": 31.4,
+      "tmin": 18.7,
+      "prob_chuva": 3,
+      "condicao": "poucas nuvens"
     },
     {
       "data": "2026-12-31",
-      "tmax": 32.1,
-      "tmin": 19.9,
-      "prob_chuva": 8,
+      "tmax": 31.7,
+      "tmin": 19.6,
+      "prob_chuva": 5,
+      "condicao": "poucas nuvens"
+    },
+    {
+      "data": "2027-01-01",
+      "tmax": 32.6,
+      "tmin": 19.3,
+      "prob_chuva": 6,
       "condicao": "poucas nuvens"
     }
   ],
@@ -157,6 +157,62 @@
     },
     {
       "data": "2026-12-25",
+      "nome": "Natal"
+    },
+    {
+      "data": "2027-01-01",
+      "nome": "Confraternização mundial"
+    },
+    {
+      "data": "2027-02-08",
+      "nome": "Carnaval"
+    },
+    {
+      "data": "2027-02-09",
+      "nome": "Carnaval"
+    },
+    {
+      "data": "2027-03-26",
+      "nome": "Sexta-feira Santa"
+    },
+    {
+      "data": "2027-03-28",
+      "nome": "Páscoa"
+    },
+    {
+      "data": "2027-04-21",
+      "nome": "Tiradentes"
+    },
+    {
+      "data": "2027-05-01",
+      "nome": "Dia do trabalho"
+    },
+    {
+      "data": "2027-05-27",
+      "nome": "Corpus Christi"
+    },
+    {
+      "data": "2027-09-07",
+      "nome": "Independência do Brasil"
+    },
+    {
+      "data": "2027-10-12",
+      "nome": "Nossa Senhora Aparecida"
+    },
+    {
+      "data": "2027-11-02",
+      "nome": "Finados"
+    },
+    {
+      "data": "2027-11-15",
+      "nome": "Proclamação da República"
+    },
+    {
+      "data": "2027-11-20",
+      "nome": "Dia da consciência negra"
+    },
+    {
+      "data": "2027-12-25",
       "nome": "Natal"
     }
   ]
