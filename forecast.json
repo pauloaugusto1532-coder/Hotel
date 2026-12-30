@@ -1,105 +1,105 @@
 {
-  "gerado_em": "2026-12-29T17:01:51.787299+00:00",
+  "gerado_em": "2026-12-30T20:29:49.078680+00:00",
   "lat": -22.1167,
   "lon": -45.05,
   "dias": [
     {
-      "data": "2026-12-29",
-      "tmax": 31.7,
-      "tmin": 18.7,
-      "prob_chuva": 0,
-      "condicao": "garoa fraca"
-    },
-    {
       "data": "2026-12-30",
-      "tmax": 32.3,
-      "tmin": 19.1,
+      "tmax": 31.7,
+      "tmin": 18.3,
       "prob_chuva": 0,
-      "condicao": "céu limpo"
+      "condicao": "poucas nuvens"
     },
     {
       "data": "2026-12-31",
       "tmax": 31.7,
-      "tmin": 18.7,
-      "prob_chuva": 1,
+      "tmin": 19.1,
+      "prob_chuva": 0,
       "condicao": "poucas nuvens"
     },
     {
       "data": "2027-01-01",
-      "tmax": 32.1,
-      "tmin": 18.1,
+      "tmax": 31.9,
+      "tmin": 18.8,
       "prob_chuva": 1,
-      "condicao": "garoa fraca"
+      "condicao": "garoa"
     },
     {
       "data": "2027-01-02",
-      "tmax": 31.4,
-      "tmin": 18.2,
-      "prob_chuva": 7,
+      "tmax": 29.8,
+      "tmin": 18.6,
+      "prob_chuva": 10,
       "condicao": "garoa fraca"
     },
     {
       "data": "2027-01-03",
-      "tmax": 30.3,
-      "tmin": 17.9,
-      "prob_chuva": 17,
-      "condicao": "trovoadas"
-    },
-    {
-      "data": "2027-01-04",
-      "tmax": 29.5,
-      "tmin": 17.9,
-      "prob_chuva": 37,
+      "tmax": 29.8,
+      "tmin": 17.6,
+      "prob_chuva": 11,
       "condicao": "garoa fraca"
     },
     {
+      "data": "2027-01-04",
+      "tmax": 30.3,
+      "tmin": 17.0,
+      "prob_chuva": 23,
+      "condicao": "garoa forte"
+    },
+    {
       "data": "2027-01-05",
-      "tmax": 23.9,
-      "tmin": 19.4,
-      "prob_chuva": 62,
+      "tmax": 25.4,
+      "tmin": 20.0,
+      "prob_chuva": 59,
       "condicao": "trovoadas"
     },
     {
       "data": "2027-01-06",
-      "tmax": 24.5,
-      "tmin": 19.3,
-      "prob_chuva": 76,
+      "tmax": 27.6,
+      "tmin": 18.4,
+      "prob_chuva": 84,
       "condicao": "trovoadas"
     },
     {
       "data": "2027-01-07",
-      "tmax": 28.2,
-      "tmin": 19.3,
-      "prob_chuva": 57,
-      "condicao": "garoa"
+      "tmax": 29.2,
+      "tmin": 18.4,
+      "prob_chuva": 61,
+      "condicao": "garoa fraca"
     },
     {
       "data": "2027-01-08",
-      "tmax": 29.6,
-      "tmin": 19.9,
-      "prob_chuva": 55,
-      "condicao": "garoa"
+      "tmax": 29.2,
+      "tmin": 18.8,
+      "prob_chuva": 47,
+      "condicao": "garoa fraca"
     },
     {
       "data": "2027-01-09",
-      "tmax": 29.1,
-      "tmin": 19.6,
+      "tmax": 28.9,
+      "tmin": 20.0,
       "prob_chuva": 64,
-      "condicao": "pancadas fracas"
-    },
-    {
-      "data": "2027-01-10",
-      "tmax": 27.1,
-      "tmin": 18.6,
-      "prob_chuva": 75,
       "condicao": "garoa forte"
     },
     {
+      "data": "2027-01-10",
+      "tmax": 26.6,
+      "tmin": 18.5,
+      "prob_chuva": 74,
+      "condicao": "pancadas fracas"
+    },
+    {
       "data": "2027-01-11",
-      "tmax": 25.0,
-      "tmin": 17.2,
-      "prob_chuva": 70,
-      "condicao": "garoa fraca"
+      "tmax": 25.1,
+      "tmin": 18.2,
+      "prob_chuva": 65,
+      "condicao": "garoa"
+    },
+    {
+      "data": "2027-01-12",
+      "tmax": 25.6,
+      "tmin": 17.4,
+      "prob_chuva": 61,
+      "condicao": "garoa"
     }
   ],
   "feriados_nacionais": [
